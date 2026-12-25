@@ -27,6 +27,16 @@ There are also 171 matching SVG icons in [icons/](icons/).
 
 Each entry has a demo, a prompt that takes its content from your own data or text, and the prompt that describes the demo.
 
+## Agent skill
+
+[Download the skill (ZIP)](https://github.com/BZBarrett/grind-graphics/raw/main/downloads/grind-graphics.zip) or read it in [skills/grind-graphics](skills/grind-graphics/SKILL.md).
+
+It gives an AI agent this library and a way of working: read the material, ask a few short questions (message, figure type, look, final size), draw, check the picture, revise.
+
+- **Claude app:** Plugins, Add, Upload plugin, then choose the ZIP.
+- **Claude Code:** unzip it into `~/.claude/skills/`, then type `/grind-graphics` or ask for a figure.
+- **Other agents** that read the [Agent Skills](https://agentskills.io) format: unzip it into their skills folder.
+
 ## Use it
 
 1. Open the website and choose a figure type, a style and, if you want, an icon style.
@@ -45,6 +55,8 @@ All demos were drawn with code. None is the output of an image model, and the pr
 - `img/`: demo pictures
 - `icons/`: SVG files
 - `src/`: the Python and C code that drew the demos. Paths in it point to the machine where it ran, so adjust them first.
+- `skills/grind-graphics/`: the agent skill, and `downloads/` with its ZIP
+- `tools/build-skill.js`: rebuilds the skill's references and the ZIP from the website data
 - `tools/build.js`: rebuilds `prompts/` and `icons/` from the website data. Run `node tools/build.js` in the main folder.
 
 ## License
