@@ -2,21 +2,26 @@
 
 Prompts, styles and icons for research figures. **Website: https://bzbarrett.github.io/grind-graphics/**
 
-![Conceptual diagram with icons](img/n-hub.webp)
+| ![County choropleth](img/m-choro.webp) | ![Street traffic map](img/m-traffic.webp) | ![Conceptual diagram with icons](img/n-hub.webp) |
+|---|---|---|
 
 ## What is here
 
 | Group | Entries | Prompts |
 |---|---|---|
 | Illustration looks | 29 | [prompts/illustration-looks.md](prompts/illustration-looks.md) |
+| Area maps | 17 | [prompts/area-maps.md](prompts/area-maps.md) |
+| Network and flow maps | 14 | [prompts/network-and-flow-maps.md](prompts/network-and-flow-maps.md) |
+| Point, surface and context maps | 23 | [prompts/point-surface-and-context-maps.md](prompts/point-surface-and-context-maps.md) |
+| Map looks | 15 | [prompts/map-looks.md](prompts/map-looks.md) |
 | Schematics | 20 | [prompts/schematics.md](prompts/schematics.md) |
 | Conceptual diagrams | 20 | [prompts/conceptual-diagrams.md](prompts/conceptual-diagrams.md) |
 | Conceptual diagrams with icons | 12 | [prompts/icon-diagrams.md](prompts/icon-diagrams.md) |
 | Icon styles | 16 | [prompts/icon-styles.md](prompts/icon-styles.md) |
-| Geography and GIS | 36 | [prompts/geography-and-gis.md](prompts/geography-and-gis.md) |
+| Geography and GIS diagrams | 23 | [prompts/geography-and-gis.md](prompts/geography-and-gis.md) |
 | Plot looks | 17 | [prompts/plot-looks.md](prompts/plot-looks.md) |
-| Charts | 40 | [prompts/charts.md](prompts/charts.md) |
-| Working prompts | 15 | [prompts/workflow.md](prompts/workflow.md) |
+| Charts | 37 | [prompts/charts.md](prompts/charts.md) |
+| Working prompts | 19 | [prompts/workflow.md](prompts/workflow.md) |
 
 There are also 171 matching SVG icons in [icons/](icons/).
 
@@ -32,16 +37,26 @@ Check the journal's rules before you submit a figure made by an image model. The
 
 ## About the demos
 
-All demos were drawn with code. None is the output of an image model, and the prompts have not been tested on every tool. All data, places and studies in them are invented.
+All demos were drawn with code. None is the output of an image model, and the prompts have not been tested on every tool. All values and studies in them are invented. Country, state, county and borough outlines on the maps are real, but the values mapped on them are not.
 
 ## Files
 
-- `index.html`, `data.js`, `more.js`, `style.js`, `geo.js`, `icons.js`: the website, with no build step
+- `index.html`, `data.js`, `more.js`, `style.js`, `geo.js`, `maps.js`, `icons.js`: the website, with no build step
 - `img/`: demo pictures
 - `icons/`: SVG files
 - `src/`: the Python and C code that drew the demos. Paths in it point to the machine where it ran, so adjust them first.
 - `tools/build.js`: rebuilds `prompts/` and `icons/` from the website data. Run `node tools/build.js` in the main folder.
 
+## License
+
+Prompts, demo pictures, text, code and the 36 geospatial icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, also commercially, if you give credit and say what you changed. The full text is in [LICENSE](LICENSE).
+
+Suggested credit: Grind Graphics by BZBarrett, https://github.com/BZBarrett/grind-graphics, CC BY 4.0.
+
+The 135 Tabler icons are not covered by this. They stay under the MIT License.
+
 ## Credits
+
+Map outlines come from the US Census Bureau and [Natural Earth](https://www.naturalearthdata.com/), through the us-atlas and world-atlas packages, and from the New York City Department of City Planning.
 
 135 icons are from [Tabler Icons](https://tabler.io/icons), MIT License. See `icons/TABLER-LICENSE.txt`. Sources that informed the prompts are listed at the end of the website.

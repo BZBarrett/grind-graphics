@@ -93,3 +93,27 @@ The attached image is my current icon set. Draw these new icons: [list]. Match i
 ```text
 Redraw each attached icon as SVG with viewBox 0 0 24 24, stroke currentColor, stroke-width [1.7], round caps and joins, no fill. At most [6] paths each, coordinates to one decimal. Name each file after its concept.
 ```
+
+## Choose the right map
+
+```text
+I attached [data file, column names and a short description]. My message is [one sentence]. Suggest three map types for it, best first. For each: what is encoded by color, size and position, the class method, the projection, and what a reader could misread. Say if a chart would work better than a map. Do not draw yet.
+```
+
+## Make a map in code
+
+```text
+Write runnable [Python with geopandas and matplotlib] code that maps [column] from [boundary file] joined to [data file] on [key]. Print the number of unmatched rows on both sides and stop if any key fails. Reproject to [EPSG code or name]. Classes at [breaks]. Missing areas in gray with a legend entry. Add a scale bar in km and the data source line. Take all shapes from my files. Never draw boundaries from memory.
+```
+
+## Restyle a map I already have
+
+```text
+The attached image and code make my current map. Change its appearance to this style: [paste a map look]. Keep the boundaries, coordinates, projection, classes, values and names exactly as they are. List every visual change you made. If the new colors make two classes hard to tell apart, say so.
+```
+
+## Check a map before I submit
+
+```text
+Review the attached map as a careful cartographer. Check: rate or raw count, class breaks, color order, contrast between neighboring classes, missing data, projection for the task, scale bar, legend units, text of at least 7 pt, clipped or overlapping names, border and place-name issues, and data credit. Return a table: issue, where, fix. Do not redraw.
+```

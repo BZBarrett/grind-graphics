@@ -294,48 +294,6 @@ The shape of one feature's effect, and how much it varies.
 
 **Watch out:** Correlated features make the curve unreliable. Consider ALE.
 
-## Choropleth map
-
-<img src="../img/c-map.webp" width="480" alt="Choropleth map demo">
-
-Rates or averages by area.
-
-**Structure for your own material**
-
-- Find: area boundaries, one rate or average for each area, and the coordinate system.
-- Arrange: Five classes with round breaks, thin borders, scale bar, north arrow, legend with units, equal-area projection. Show missing areas in gray.
-
-**Demo prompt**
-
-> Choropleth of mean surface temperature by census tract. 5 classes on a sequential map with round breaks, thin gray borders, no basemap. Scale bar, north arrow, legend with units. Use an equal-area projection suited to the study city.
-
-**With blanks**
-
-> Choropleth of [rate] by [area unit]. [5] classes on a sequential map with round breaks, thin gray borders, no basemap. Scale bar, north arrow, legend with units. Use an equal-area projection suited to [region].
-
-**Watch out:** Map rates, not raw counts. Say how you classed the data.
-
-## Bivariate map
-
-<img src="../img/c-bivar.webp" width="480" alt="Bivariate map demo">
-
-Two variables and where they coincide.
-
-**Structure for your own material**
-
-- Find: area boundaries and two variables for each area.
-- Arrange: Tertiles of both in a 3 by 3 palette with a square legend and labeled directions.
-
-**Demo prompt**
-
-> Bivariate choropleth of surface heat and income by census tract. Tertiles of each, 3 by 3 palette mixing pink and teal, white borders. Square legend with arrows for the increasing direction of each variable.
-
-**With blanks**
-
-> Bivariate choropleth of [variable A] and [variable B] by [area unit]. Tertiles of each, 3 by 3 palette mixing [pink and teal], white borders. Square legend with arrows for the increasing direction of each variable.
-
-**Watch out:** Readers need help. Name two or three key areas in the text.
-
 ## Field with vectors
 
 <img src="../img/c-field.webp" width="480" alt="Field with vectors demo">
@@ -608,27 +566,6 @@ Training runs that differ only near the end.
 > Plot [loss] over [200 epochs] for [methods], mean and one SD over [5] seeds. Add an inset that enlarges [epochs 140 to 199], linked to its source box by thin lines. The inset has its own tick labels.
 
 **Watch out:** Say how many runs, and how you picked the final epoch.
-
-## Flow map
-
-<img src="../img/c-flowmap.webp" width="480" alt="Flow map demo">
-
-Movement between places.
-
-**Structure for your own material**
-
-- Find: origin and destination coordinates and a volume for each pair.
-- Arrange: Curved lines with width scaled to volume, a width key, a simple base map. Drop flows below a stated threshold.
-
-**Demo prompt**
-
-> Flow map from 8 districts to the main station. Curved lines, width proportional to trips, semi-transparent, small open dots at origins, red dot at the destination, simple boundary, line-width key with three sizes.
-
-**With blanks**
-
-> Flow map from [origins] to [destination]. Curved lines, width proportional to [volume], semi-transparent, small open dots at origins, red dot at the destination, simple boundary, line-width key with three sizes.
-
-**Watch out:** Many origins and destinations turn to spaghetti. Filter or group.
 
 ## Space-time cube
 
