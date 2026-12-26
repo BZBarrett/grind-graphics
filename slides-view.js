@@ -7,9 +7,13 @@ let cur="evidence",n=1,mode=0,talk="",show=1;
 const TOP=["Make slides from the material I attached, in the style below. Each slide has one message, written as a full-sentence title, and a chart, map, figure or diagram that proves it. At most 40 words on a slide.\nUse only facts and numbers from my material. If something is missing, say so and leave a marked gap.\nGive me an editable 16:9 PowerPoint file with real text and native charts, and put what I will say in the speaker notes.\n\n",
 "Restyle the deck I attached in the style below. Keep every fact, number, figure, note and the order of the slides. Change only colors, type, spacing and layout. Set colors and fonts in the slide master and keep text, tables and charts editable.\nList the slides that have too much text, but do not cut anything without asking.\n\n",""];
 const prompt=s=>TOP[mode]+spec(s);
-const src=(id,k)=>`img/sl-${id}-${k}.webp`,kind=k=>KINDS[k-1];
+const kind=k=>KINDS[k-1];
+// One file per slide on the website. With SLIDE_SHEETS (the artifact copy) the same pictures come from a few large sheets: cells have a 4 px border, so neighbors never show.
+const cell=(u,cols,rows,i,w,h)=>{const W=cols*(w+8),H=rows*(h+8),x=(i%cols*(w+8)+4)/(W-w)*100,y=(Math.floor(i/cols)*(h+8)+4)/(H-h)*100;return{src:"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='960' height='540'/%3E",style:`background:url(${u}) ${x}% ${y}%/${W/w*100}% ${H/h*100}%`}};
+const file=(id,k,all)=>!window.SLIDE_SHEETS?{src:`img/sl-${id}-${k}.webp`,style:""}:all?cell(`img/slk-${k}.webp`,6,4,SLIDES.findIndex(s=>s.id===id),480,270):cell(`img/sls-${id}.webp`,4,4,k-1,960,540);
+const src=(id,k,all)=>{const f=file(id,k,all);return f.src+(f.style?`" style="${f.style}`:"")};
 // viewer
-function slide(k,focus){n=(k-1+KINDS.length)%KINDS.length+1;const s=by[cur];$("sbig").src=src(cur,n);$("sbig").alt=`${s.n} style, slide ${n}: ${kind(n)[1]}`;$("scap").textContent=`${n} of ${KINDS.length}: ${kind(n)[1]}`;
+function slide(k,focus){n=(k-1+KINDS.length)%KINDS.length+1;const s=by[cur];{const f=file(cur,n);$("sbig").src=f.src;$("sbig").style.cssText=f.style}$("sbig").alt=`${s.n} style, slide ${n}: ${kind(n)[1]}`;$("scap").textContent=`${n} of ${KINDS.length}: ${kind(n)[1]}`;
  [...$("sth").children].forEach((b,i)=>b.setAttribute("aria-pressed",i+1===n));const b=$("sth").children[n-1];if(b&&focus!==0)$("sth").scrollTo({left:b.offsetLeft-$("sth").clientWidth/2+b.clientWidth/2,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
 function pick(id){cur=id;const s=by[id];$("sname").textContent=s.n;$("suse").textContent=s.u;$("sfit").textContent="Good for: "+s.k.map(t=>TALK[t].toLowerCase()).join(", ")+".";
  $("ssw").innerHTML=["Page","Text","Panel","Accent","Second"].map((l,i)=>`<li><i style="background:#${s.c[i]}"></i><span>${l}<br><code>#${s.c[i]}</code></span></li>`).join("");
@@ -19,7 +23,7 @@ function pick(id){cur=id;const s=by[id];$("sname").textContent=s.n;$("suse").tex
  document.querySelectorAll("#schips button,#sgal button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.i===id));$("sprompt").innerHTML=hl(prompt(s));if($("bs").value!==id){$("bs").value=id}build();kinds();slide(n,0)}
 const list=()=>SLIDES.filter(s=>!talk||s.k.includes(talk));
 function styles(){const l=list();$("schips").innerHTML=l.map(s=>`<button data-i="${s.id}" aria-pressed="${s.id===cur}">${s.n}</button>`).join("");
- $("sgal").innerHTML=l.map(s=>`<button data-i="${s.id}" aria-pressed="${s.id===cur}"><img src="${src(s.id,show)}" alt="" width="960" height="540" loading="lazy"><b>${s.n}</b><span>${esc(s.w.Feel)}</span></button>`).join("");$("scount").textContent=talk?`${l.length} of ${SLIDES.length} styles suit this kind of talk.`:`All ${SLIDES.length} styles.`}
+ $("sgal").innerHTML=l.map(s=>`<button data-i="${s.id}" aria-pressed="${s.id===cur}"><img src="${src(s.id,show,1)}" alt="" width="960" height="540" loading="lazy"><b>${s.n}</b><span>${esc(s.w.Feel)}</span></button>`).join("");$("scount").textContent=talk?`${l.length} of ${SLIDES.length} styles suit this kind of talk.`:`All ${SLIDES.length} styles.`}
 $("stalk").innerHTML='<option value="">Any talk</option>'+PLANS.map(p=>`<option value="${p[0]}">${p[1]}</option>`).join("");
 $("stalk").onchange=()=>{talk=$("stalk").value;styles();if(!list().some(s=>s.id===cur))pick(list()[0].id)};
 $("schips").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.i)};
