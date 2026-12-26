@@ -1,0 +1,34 @@
+{
+ "name": "Assertion and evidence",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "1C2430",
+  "muted": "5B6573",
+  "panel": "F1F4F6",
+  "line": "CBD2DA",
+  "accent": "0B7A75",
+  "accent2": "E08E2B",
+  "series": [
+   "0B7A75",
+   "E08E2B",
+   "5B6573",
+   "7A5BA6"
+  ]
+ },
+ "fonts": {
+  "head": "Arial",
+  "body": "Arial"
+ },
+ "layout": {
+  "title_size": 32,
+  "margin": 0.7,
+  "cover": "left",
+  "statement": "plain",
+  "panel": "fill",
+  "steps": "flow",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "plain",
+  "cover_size": 52
+ }
+}

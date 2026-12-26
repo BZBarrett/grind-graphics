@@ -1,6 +1,8 @@
 # Grind Graphics
 
-Prompts, styles and icons for research figures. **Website: https://bzbarrett.github.io/grind-graphics/**
+Prompts, styles, icons and agent skills for research figures and academic slides.
+
+**Website: [Figures](https://bzbarrett.github.io/grind-graphics/) | [Slides](https://bzbarrett.github.io/grind-graphics/#slides)**
 
 | ![County choropleth](img/m-choro.webp) | ![Street traffic map](img/m-traffic.webp) | ![Conceptual diagram with icons](img/n-hub.webp) |
 |---|---|---|
@@ -27,7 +29,29 @@ There are also 171 matching SVG icons in [icons/](icons/).
 
 Each entry has a demo, a prompt that takes its content from your own data or text, and the prompt that describes the demo.
 
-## Agent skill
+## Academic slides
+
+| ![Map atlas style](img/sl-atlas-7.webp) | ![Thesis defense style](img/sl-defense-6.webp) | ![Two-ink style](img/sl-twoink-1.webp) |
+|---|---|---|
+
+24 slide styles, each shown on the same 16 slides. For every style there is:
+
+- a short prompt that describes only the look: [prompts/slide-styles.md](prompts/slide-styles.md)
+- a skill with exact values, a deck builder and checks: `skills/slides-<style>/`, with ZIPs in [downloads/](downloads/)
+- an editable demo deck: `skills/slides-<style>/assets/demo.pptx`
+
+[skills/grind-slides](skills/grind-slides/SKILL.md) has all 24 styles in one skill ([ZIP](https://github.com/BZBarrett/grind-graphics/raw/main/downloads/grind-slides.zip)). There are also prompts for [26 slide types](prompts/slide-types.md) and [15 working prompts for talks](prompts/slide-workflow.md).
+
+To build a deck without an agent, write an outline and run:
+
+```bash
+pip install python-pptx
+cd skills/slides-evidence
+python3 scripts/build_deck.py assets/demo.json -o talk.pptx
+python3 scripts/check_deck.py talk.pptx --minutes 12
+```
+
+## Agent skill for figures
 
 [Download the skill (ZIP)](https://github.com/BZBarrett/grind-graphics/raw/main/downloads/grind-graphics.zip) or read it in [skills/grind-graphics](skills/grind-graphics/SKILL.md).
 
@@ -52,7 +76,9 @@ All demos were drawn with code. None is the output of an image model, and the pr
 ## Files
 
 - `index.html`, `data.js`, `more.js`, `style.js`, `geo.js`, `maps.js`, `icons.js`: the website, with no build step
-- `img/`: demo pictures
+- `slides.js`, `talks.js`, `slides-view.js`: the Slides view
+- `img/`: demo pictures. `sl-*` are the slides
+- `src/slides/`: slide styles, the demo talk and the deck builder. `python3 tools/build_slides.py` rebuilds the slide skills, ZIPs, pictures and prompt files from them
 - `icons/`: SVG files
 - `src/`: the Python and C code that drew the demos. Paths in it point to the machine where it ran, so adjust them first.
 - `skills/grind-graphics/`: the agent skill, and `downloads/` with its ZIP

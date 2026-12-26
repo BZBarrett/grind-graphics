@@ -1,0 +1,36 @@
+{
+ "name": "Earth and ecology",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "234D3C",
+  "muted": "5A7265",
+  "panel": "EEF5E8",
+  "line": "BED2B6",
+  "accent": "6F9B4B",
+  "accent2": "C2703D",
+  "series": [
+   "234D3C",
+   "C2703D",
+   "6F9B4B",
+   "3E86A0"
+  ],
+  "quiet": "B6C4B4"
+ },
+ "fonts": {
+  "head": "Trebuchet MS",
+  "body": "Trebuchet MS"
+ },
+ "layout": {
+  "title_size": 32,
+  "cover": "blob",
+  "statement": "center",
+  "panel": "round",
+  "steps": "line",
+  "takeaways": "columns",
+  "furniture": "num",
+  "icon_style": "circle",
+  "icon_multi": true,
+  "backdrop": "blob",
+  "cover_size": 44
+ }
+}

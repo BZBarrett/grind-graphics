@@ -1,0 +1,87 @@
+// Slides view: slide types, talk plans, working prompts, sources. The 24 styles are in slides.js, which tools/build_slides.py writes.
+// Slide type: [id, name, demo slide number, when to use it, prompt]
+const KINDS=[
+["cover","Title slide",1,"Opening. It is on screen longest, so it can carry one strong picture.","Make a title slide. Show the short talk title, the speaker, the affiliation, the event and the date. Add one picture or icon that shows the topic, not decoration. Leave out the abstract and the outline."],
+["statement","Question or key sentence",2,"The research question, a turning point, or the one thing people should repeat.","Make a slide with one sentence of at most ten words: [the question or finding]. Add one short line below it for context. Nothing else, apart from one icon if it helps."],
+["points","Two to four ideas",3,"Parallel reasons, factors or contributions. Use it in place of a bullet list.","Make a slide with [2 to 4] parallel ideas from my material. For each: a name of one to three words, one line of at most eight words, and one icon from the same family. The title says what the ideas add up to."],
+["steps","Method in steps",4,"A process with an order: sampling, pipeline, protocol.","Show my method as [3 to 5] steps from left to right. Each step has a verb as its name and one line with the key number, such as sample size, rate or duration. Use one arrow style. Leave software names and parameters for the notes."],
+["section","Section break",5,"Start of a part in talks over 20 minutes.","Make a section break with the number and name of the part, and one line that says what this part answers. Same layout for every section."],
+["chart","Chart with a takeaway",6,"A result from numbers.","Turn [data file, columns] into a native, editable chart for a slide. Choose the form that shows [comparison]. Highlight only [the group in the title], make all others gray, label the data directly, and drop the legend. Beside it put the one number to remember. Below it put n, the unit and what the interval shows."],
+["figure","Figure or map with notes",7,"A figure that you already have, with up to three things to notice.","Place my figure [file] on a slide at two thirds of the width. Beside it add up to three short facts that tell people where to look. Redraw labels that would be under 14 pt on the slide. For a map keep the legend and the scale bar."],
+["picture","Full-page picture",8,"A field site, a satellite scene, an object or a place.","Fill the slide with my picture [file]. Crop, never stretch. Put a title of at most eight words on a solid panel where the picture is quiet, with the credit in small type. Do not alter the content of the picture."],
+["compare","Comparison",9,"Two options, before and after, ours and the baseline.","Compare [A] and [B] side by side with the same three criteria in the same order. Mark the one that the title argues for. End with one line that says what follows from it."],
+["stats","Key numbers",10,"One to three numbers that carry the result.","Show [1 to 3] numbers from my material in very large type. Under each write what it counts and for whom. Print the interval and n in one line below. Do not round so far that the meaning changes."],
+["table","Small table",11,"Exact values that people will compare.","Turn [table] into a slide table with at most six rows and five columns. Keep only the rows I will talk about. Mark one row or cell. Align numbers by decimal point, print units in the header, and use horizontal lines only."],
+["equation","Equation explained",12,"One model that matters for the argument.","Show this equation in large type: [equation]. Below it list each symbol with its meaning in plain words. Mark the one term that the talk is about. Leave derivations for the backup slides."],
+["timeline","Timeline",13,"Project plan, study period or history.","Make a timeline of [3 to 5] points from my material. Each has a date, a name and one short line. Mark today or the point that needs a decision. Space the points by time if the gaps matter, and say so if not."],
+["quote","Quotation",14,"Interviews, archives, literature.","Show this passage word for word: [quotation]. Give the source below it. Mark the few words I will discuss. Do not correct, shorten or translate without saying so on the slide."],
+["takeaways","Takeaways",15,"Last content slide. Use it in place of Conclusions.","Write [up to 3] takeaways. Each is a claim of at most eight words with one line of evidence. They answer the question from the start of the talk. No new results."],
+["closing","Closing slide",16,"Stays up during questions.","Make a closing slide that is useful during questions: one line of thanks, my contact, a link or QR code to the paper and data, and the key references. Do not write only Questions?"],
+];
+const MOREKINDS=[
+["Research gap","Show what is known on the left and what is missing on the right, with the gap in the accent color. Name two or three studies from my references, and do not invent any. End with my question."],
+["Roadmap","Show the parts of the talk as a horizontal path with [3 to 4] stops. Repeat the slide at each part with the current stop marked. Do not write a text agenda."],
+["Conceptual framework","Draw my framework as a diagram with [3 to 6] parts and labeled arrows. Every part and arrow must be in my text. Reveal it in two or three steps if it has more than four parts."],
+["Study area","Show a locator map and a main map of [area]. Take outlines from my files or a named public source. Add scale, source and the number of sites. Leave out roads and labels that I will not mention."],
+["Data overview","Show what one row of my data is, how many there are, where and when they come from, and what is missing. Use three numbers and one small picture of the data."],
+["Several panels, one at a time","Split my figure with [number] panels into separate slides. Keep the axes and colors the same on all of them so that people see only the new part."],
+["Limits","State [2 to 3] limits. For each give its likely direction, what I did about it and what would settle it. Same type size as the results."],
+["Contributions","List [2 to 4] contributions to theory, method or practice. For each point to the slide that supports it."],
+["Backup slide","Make a backup slide for this question: [question]. Put the short answer in the title, the evidence below it and a number that I can jump to."],
+["Paper in one slide","Summarize my paper on one slide: question, method picture, main result and meaning, read from left to right. At most 40 words."],
+];
+// Talk plan: [id, name, minutes, slides, order, note]
+const PLANS=[
+["conference","Conference talk","10 to 15 min","10 to 14","Question, gap, method in one or two slides, three to five results, meaning, takeaways","Cut the method first. People came for the result."],
+["lightning","Lightning talk","3 to 5 min","4 to 6","Finding, one picture as proof, why it matters, where to find you","Start with the result, not the background."],
+["seminar","Seminar or invited talk","45 to 60 min","30 to 45","Problem as a story, roadmap, two or three parts with a summary each, limits, outlook","Give people a place to rejoin after each part."],
+["defense","Thesis defense","30 to 45 min","25 to 35","Question, roadmap of chapters, one block for each chapter, synthesis, limits, contributions","Prepare numbered backup slides for likely questions."],
+["job","Job talk","45 min","30 to 40","Big question, one deep project, one short project, plan for the next years, teaching and fit","People outside your field vote too. Define terms."],
+["lecture","Lecture","50 min","25 to 35","Question of the day, three blocks of explain, example and task, common errors, summary","Plan a task about every 15 minutes."],
+["grant","Grant or panel briefing","5 to 10 min","6 to 10","Problem in numbers, gap, aims, approach, early results, timeline, team and budget, impact","Answer the call's criteria in its own order."],
+["lab","Lab meeting","20 to 30 min","8 to 15","Question, change since last time, results in progress, what does not work, decisions needed","Ask for the help you need on the first slide."],
+["public","Public talk","15 to 20 min","12 to 20","A person or a place, the question, one surprising number, three short parts, what people can do","No acronyms, no p values, one map at most."],
+["workshop","Workshop or tutorial","60 to 90 min","20 to 40","Goal, short demo, exercise, common errors, repeat, summary, material to take home","Slides give the task. Details go in a handout."],
+["keynote","Keynote","30 to 45 min","25 to 45","One big idea, three stories that support it, objection and answer, call to act","Many simple slides are better than few full ones."],
+];
+const SWORK=[
+["Paper to talk","Turn the attached paper into a [12] minute [conference talk] for [audience].\nFirst give me one sentence that the audience should remember, then a list of slide titles. Each title is a full sentence that states one message, and the titles tell the story when read in order.\nAim for about one slide a minute. For each slide name the evidence from the paper (figure, number, table) with its page. Mark anything you could not find.\nStop there and wait for my changes before you make slides."],
+["Outline to slides","Make slides from the approved list of titles. For each slide choose the form that proves the title: chart, map, figure, steps, comparison, numbers or one sentence. Use a list only if nothing else works.\nKeep text under 40 words on a slide. Write what I will say in the notes, 60 to 120 words each. Use only numbers from my files."],
+["Restyle my deck","Restyle the attached deck. Keep every fact, number, figure, order and note. Change only colors, type, spacing and layout to the style below. Set colors and fonts in the slide master so that I can change them once.\nKeep text, charts and tables editable. List any slide that has too much text, but do not cut it without asking.\n\n[paste a style]"],
+["Figure from paper to slide","Redraw this paper figure for a slide. Keep the data exact. Show only the panel that supports: [message]. Highlight one series and gray the others. Labels at least 14 pt on a 13.3 inch wide slide, direct labels in place of the legend, thicker lines. Use the colors of my deck: [hex codes]. Give me an editable chart, or SVG with real text."],
+["Titles first","Here are my slide titles. Rewrite each topic title as a full-sentence claim of at most 12 words that the slide proves. Do not make a claim stronger than the evidence. Show old and new side by side and mark slides where the content does not support any claim."],
+["Speaker notes","Write speaker notes for each slide in my voice: short sentences, no jargon that I do not use. Start with the point, then guide the eye through the picture, then link to the next slide. About [130] words a minute, [12] minutes in total. Do not add facts."],
+["Cut to time","My talk has [25] slides and I have [12] minutes. Rank the slides by how much the main message needs them. Suggest which to drop, merge or move to backup, and say what the audience loses each time. Show the new list with minutes for each slide."],
+["Critique my slides","Look at each slide as a person in the last row who sees it for the first time. For each slide say what you notice first, whether the content proves the title, what is hard to read and one fix. End with the three changes that matter most. Do not praise."],
+["Question practice","Act as [three reviewers: a methods expert, a skeptic and someone from another field]. Ask the hardest fair questions about my talk, one at a time. After each answer tell me what was missing. At the end list the backup slides I should prepare."],
+["Another audience","Adapt this talk for [city planners] in [8] minutes. Keep the findings and their uncertainty. Replace method detail with what it means for their decisions. Define every term. List what you removed."],
+["Accessible slides","Check the deck for contrast under 4.5 to 1, color as the only cue, text under 18 pt, missing alt text, missing or repeated slide titles and wrong reading order. Fix what does not change the content. List the rest with the slide number."],
+["Keep the official template","Use the attached template from my [university or conference]. Keep its logo, colors and fonts. Use its own layouts and placeholders, not new text boxes. Apply only these rules to my content: one message a slide, full-sentence titles, evidence as pictures, sources in small type."],
+["Describe a style","Describe the visual style of the attached slides so that another tool can apply it: page color, text colors with hex codes, one or two accents, fonts and sizes, margins, title position, boxes, charts, icons and what they avoid. Describe the look only. Leave out names, logos and content."],
+["Move to Beamer, Quarto or Marp","Convert this outline to [Beamer, Quarto revealjs or Marp]. Keep titles, notes and sources. Set these colors and fonts once at the top: [paste a style]. Use one slide layout for each slide type. Compile it and fix every overfull box before you give it to me."],
+["Translate the deck","Translate the slides and notes into [language]. Keep layout, numbers, units and names. Use the terms that are usual in [field], and list the ones you were unsure of. Shorten where the text grows, so that nothing overflows."],
+];
+// Existing skills and tools: [name, url, what it offers, output, license as stated on the page read]
+const STOOLS=[
+["Agent skills",null],
+["K-Dense scientific-slides","https://github.com/K-Dense-AI/scientific-agent-skills","Talk structure, timing and checks. The default route makes each slide as an AI image.","PDF, PowerPoint, Beamer","MIT"],
+["elegant-academic-slides","https://github.com/cw-wan/elegant-academic-slides-skill","A design guide for one quiet look with serif titles and SVG figures.","PowerPoint, PDF","None stated"],
+["presenting-conference-talks","https://github.com/Orchestra-Research/AI-Research-SKILLs","From a finished ML or systems paper to slides, notes and a script, with slide counts for each talk type.","Beamer PDF, PowerPoint","See repository"],
+["frontend-slides","https://github.com/zarazhangrui/frontend-slides","Web slides with 12 style presets and 34 bold templates. Not only for research.","HTML, PDF","MIT"],
+["academic-pptx-skill","https://github.com/kxgcayh/academic-pptx-skill","Argument structure, action titles and citation rules for academic decks.","PowerPoint","See repository"],
+["beamer-presentation-template","https://github.com/Moviw/beamer-presentation-template","A skill for Beamer talks in the Madrid theme.","LaTeX, PDF","See repository"],
+["powerpoint-skill","https://github.com/noi1r/powerpoint-skill","A workflow for academic PowerPoint decks.","PowerPoint","See repository"],
+["Slide tools",null],
+["Quarto revealjs","https://quarto.org/docs/presentations/revealjs/","Slides from Markdown with R, Python or Julia results inside.","HTML, PDF","See website"],
+["Marp","https://marp.app/","The quickest route from Markdown to slides. Themes are plain CSS.","HTML, PDF, PowerPoint","See website"],
+["Slidev","https://sli.dev/","Markdown slides for talks with much code.","HTML, PDF, PNG","See website"],
+["Touying","https://touying-typ.github.io/","Typst slides with academic themes, a fast option next to LaTeX.","PDF","See website"],
+];
+const SRULES=[
+["Say it in the title","Write a full sentence that states the message, then prove it with a picture. In one experiment, people understood and remembered a talk better with such slides.","https://writing.engr.psu.edu/research.html","Penn State"],
+["One idea, about one minute","If a slide needs longer, split it. Count slides against your time slot before you design.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8638955/","Naegle 2021"],
+["Results get the space","For a 15-minute talk one guide suggests 10 to 15 slides, with a third to a half on findings.","https://cambridge.org/core/journals/ps-political-science-and-politics/article/am-i-pretty-10-tips-to-designing-visually-appealing-slideware-presentations/A163B697E962930AFBF146D56BF150F3","PS: Political Science & Politics"],
+["Draw it again for the room","A paper figure is read at 30 cm, a slide at 10 m. Drop panels, thicken lines, use labels of 14 pt or more.",null,null],
+["One color for the point","Gray for everything else. Keep the same meaning for a color through the whole talk.",null,null],
+["Keep it honest","Put n, units and intervals on the slide. Mark simulated or preliminary data.",null,null],
+];

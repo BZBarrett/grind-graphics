@@ -109,3 +109,5 @@ It reports resolution at the final width and content that touches the edge, and 
 Give the figure, the source (code or vector file) and a caption whose first sentence is the message. Name anything you assumed. If the figure goes to a journal and an image model made any part of it, point to the policy note in `references/checks.md`.
 
 Then offer two or three specific next moves, such as "same map in grayscale for print" or "split the two groups into panels". When they ask for a change, make that change and leave the rest alone. For a second figure in the same paper, reuse the look, colors and icon style without asking again.
+
+For a whole talk and not one figure, use the slide skills on https://bzbarrett.github.io/grind-graphics/#slides. Their styles name the matching looks from this library.

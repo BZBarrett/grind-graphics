@@ -1,0 +1,38 @@
+{
+ "name": "Humanities reading",
+ "colors": {
+  "bg": "FBF7EF",
+  "ink": "2E251C",
+  "muted": "6E6154",
+  "panel": "F1E9DA",
+  "line": "CDBFA8",
+  "accent": "7A2E2A",
+  "accent2": "6B6B3A",
+  "series": [
+   "7A2E2A",
+   "6B6B3A",
+   "B08A4A",
+   "8A7F73"
+  ]
+ },
+ "fonts": {
+  "head": "Bookman Old Style",
+  "body": "Cambria"
+ },
+ "layout": {
+  "title_mode": "center",
+  "title_size": 32,
+  "title_bold": false,
+  "margin": 1.2,
+  "cover": "frame",
+  "statement": "center",
+  "statement_size": 40,
+  "panel": "none",
+  "steps": "line",
+  "takeaways": "rows",
+  "furniture": "folio",
+  "icon_style": "ring",
+  "italic_sub": true,
+  "cover_size": 38
+ }
+}

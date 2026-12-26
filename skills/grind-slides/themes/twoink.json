@@ -1,0 +1,35 @@
+{
+ "name": "Two-ink print",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "1B1F4B",
+  "muted": "5B5F86",
+  "panel": "EEF0FC",
+  "line": "C5CBEF",
+  "accent": "2A4BD7",
+  "accent2": "FF5C7A",
+  "series": [
+   "2A4BD7",
+   "FF5C7A",
+   "7A3FB0",
+   "9AA3D8"
+  ]
+ },
+ "fonts": {
+  "head": "Trebuchet MS",
+  "body": "Trebuchet MS"
+ },
+ "layout": {
+  "title_size": 34,
+  "cover": "shapes",
+  "statement": "invert",
+  "statement_size": 46,
+  "panel": "tint",
+  "steps": "numbers",
+  "takeaways": "columns",
+  "furniture": "num",
+  "icon_style": "circle",
+  "icon_multi": true,
+  "cover_size": 46
+ }
+}

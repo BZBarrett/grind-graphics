@@ -1,0 +1,35 @@
+{
+ "name": "Dark stage",
+ "colors": {
+  "bg": "10151E",
+  "ink": "EEF2F7",
+  "muted": "A9B5C4",
+  "panel": "1C2430",
+  "line": "3A4657",
+  "accent": "FFB347",
+  "accent2": "6FB3E0",
+  "series": [
+   "FFB347",
+   "6FB3E0",
+   "7FD1AE",
+   "E58CA8"
+  ],
+  "card": "1C2430"
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 36,
+  "cover": "picture",
+  "statement": "plain",
+  "panel": "round",
+  "steps": "cards",
+  "takeaways": "columns",
+  "furniture": "num",
+  "icon_style": "tile",
+  "icon_multi": false,
+  "cover_size": 46
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Field notebook",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "27408B",
+  "muted": "56648F",
+  "panel": "FFFFFF",
+  "line": "D3DEF0",
+  "accent": "E2703A",
+  "accent2": "27408B",
+  "series": [
+   "E2703A",
+   "27408B",
+   "4E9A6B",
+   "8E6BB0"
+  ],
+  "card": "FFFFFF",
+  "quiet": "A9B4D0"
+ },
+ "fonts": {
+  "head": "Comic Sans MS",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 34,
+  "cover": "frame",
+  "statement": "center",
+  "panel": "shadow",
+  "steps": "cards",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "plain",
+  "backdrop": "grid",
+  "icon_multi": true,
+  "cover_size": 44
+ }
+}

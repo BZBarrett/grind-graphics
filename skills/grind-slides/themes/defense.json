@@ -1,0 +1,35 @@
+{
+ "name": "Thesis defense",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "1D2F4F",
+  "muted": "5A6880",
+  "panel": "EEF2F7",
+  "line": "C3CCDA",
+  "accent": "B5892E",
+  "accent2": "1D2F4F",
+  "series": [
+   "1D2F4F",
+   "B5892E",
+   "5E8C8A",
+   "A65A4A"
+  ],
+  "quiet": "B9C2CF"
+ },
+ "fonts": {
+  "head": "Cambria",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 32,
+  "title_y": 0.65,
+  "cover": "center",
+  "statement": "center",
+  "panel": "fill",
+  "steps": "numbers",
+  "takeaways": "rows",
+  "furniture": "tracker",
+  "icon_style": "circle",
+  "cover_size": 48
+ }
+}

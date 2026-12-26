@@ -1,0 +1,38 @@
+{
+ "name": "Large type",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "111111",
+  "muted": "4A4A4A",
+  "panel": "F4F4F4",
+  "line": "111111",
+  "accent": "FFD21F",
+  "accent2": "1E5AD6",
+  "series": [
+   "1E5AD6",
+   "111111",
+   "9A9A9A",
+   "FFD21F"
+  ],
+  "quiet": "C4C4C4",
+  "accent_text": "111111"
+ },
+ "fonts": {
+  "head": "Arial Black",
+  "body": "Arial"
+ },
+ "layout": {
+  "title_size": 36,
+  "title_bold": false,
+  "cover": "giant",
+  "statement": "invert",
+  "statement_size": 60,
+  "panel": "none",
+  "steps": "line",
+  "takeaways": "columns",
+  "furniture": "num",
+  "icon_style": "circle",
+  "cover_size": 64,
+  "callout": "accent"
+ }
+}

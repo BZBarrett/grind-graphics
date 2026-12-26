@@ -1,0 +1,35 @@
+{
+ "name": "High contrast",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "000000",
+  "muted": "333333",
+  "panel": "F0F0F0",
+  "line": "000000",
+  "accent": "0B5CAD",
+  "accent2": "B34700",
+  "series": [
+   "0B5CAD",
+   "B34700",
+   "000000",
+   "5A5A5A"
+  ],
+  "quiet": "9A9A9A"
+ },
+ "fonts": {
+  "head": "Verdana",
+  "body": "Verdana"
+ },
+ "layout": {
+  "title_size": 30,
+  "cover": "left",
+  "statement": "plain",
+  "statement_size": 44,
+  "panel": "outline",
+  "steps": "numbers",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "square",
+  "cover_size": 46
+ }
+}

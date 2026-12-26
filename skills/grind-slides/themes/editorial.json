@@ -1,0 +1,36 @@
+{
+ "name": "Editorial",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "20201F",
+  "muted": "66625E",
+  "panel": "F7EFEC",
+  "line": "D9CFCA",
+  "accent": "A63D2F",
+  "accent2": "2F5D62",
+  "series": [
+   "A63D2F",
+   "2F5D62",
+   "C99A3B",
+   "8A8580"
+  ]
+ },
+ "fonts": {
+  "head": "Georgia",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 36,
+  "title_bold": false,
+  "margin": 0.85,
+  "cover": "block",
+  "statement": "plain",
+  "panel": "none",
+  "steps": "numbers",
+  "takeaways": "columns",
+  "furniture": "folio",
+  "icon_style": "plain",
+  "italic_sub": true,
+  "cover_size": 46
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "Map atlas",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "21483F",
+  "muted": "55706A",
+  "panel": "EEF4EF",
+  "line": "8FA79E",
+  "accent": "3C7FA6",
+  "accent2": "B9792B",
+  "series": [
+   "3C7FA6",
+   "B9792B",
+   "21483F",
+   "A8493B"
+  ],
+  "quiet": "B4C3BD"
+ },
+ "fonts": {
+  "head": "Cambria",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 30,
+  "margin": 0.8,
+  "title_y": 0.7,
+  "cover": "frame",
+  "statement": "center",
+  "panel": "fill",
+  "steps": "line",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "ring",
+  "backdrop": "neatline",
+  "italic_sub": true,
+  "cover_size": 42
+ }
+}

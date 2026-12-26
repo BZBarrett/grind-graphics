@@ -1,0 +1,351 @@
+{
+ "meta": {
+  "title": "Shade and the afternoon street",
+  "subtitle": "Why the hottest hours empty the sidewalk",
+  "authors": "Ada Rivera, Sam Okoye",
+  "speaker": "Ada Rivera",
+  "affiliation": "Riverside Urban Climate Lab",
+  "event": "Cities and Climate Meeting",
+  "date": "May 2027",
+  "short": "Shade and the afternoon street",
+  "sections": [
+   "Question",
+   "Method",
+   "Results",
+   "Outlook"
+  ]
+ },
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "Shade and the afternoon street",
+   "image": "demo-cover.jpg",
+   "icon": "trees",
+   "alt": "Map of the invented study city",
+   "notes": "Welcome. In ten minutes I will show that shade matters most at three in the afternoon, and where our city lacks it."
+  },
+  {
+   "kind": "statement",
+   "section": "Question",
+   "text": "At 3 pm, half the street empties",
+   "sub": "We asked how much of that is heat, and how much shade can bring back.",
+   "icon": "walk",
+   "notes": "Pause here. Ask the audience when they last crossed the street to walk in the shade."
+  },
+  {
+   "kind": "points",
+   "section": "Question",
+   "title": "Three things keep people outside in hot weather",
+   "items": [
+    {
+     "icon": "trees",
+     "head": "Shade",
+     "text": "Trees, awnings and tall walls"
+    },
+    {
+     "icon": "wind",
+     "head": "Moving air",
+     "text": "Open corners and wide streets"
+    },
+    {
+     "icon": "clock",
+     "head": "Time of day",
+     "text": "Trips move to morning and evening"
+    }
+   ],
+   "notes": "Shade is the only one of the three that a city can add within a few years."
+  },
+  {
+   "kind": "steps",
+   "section": "Method",
+   "title": "We measured heat and counted people on 72 streets",
+   "steps": [
+    {
+     "icon": "map-pin",
+     "head": "Select",
+     "text": "24 streets for each shade level"
+    },
+    {
+     "icon": "thermometer",
+     "head": "Measure",
+     "text": "Air temperature every 10 minutes"
+    },
+    {
+     "icon": "walk",
+     "head": "Count",
+     "text": "People passing, by hour"
+    },
+    {
+     "icon": "chart-line",
+     "head": "Compare",
+     "text": "Same hour, same weather"
+    }
+   ],
+   "notes": "Streets were matched on width, traffic and land use before we compared them."
+  },
+  {
+   "kind": "section",
+   "section": "Results",
+   "number": "2",
+   "title": "What shade changes",
+   "sub": "Temperature first, then people",
+   "notes": "One breath. Say what comes next."
+  },
+  {
+   "kind": "chart",
+   "section": "Results",
+   "title": "Shaded streets stay 5 °C cooler at the peak",
+   "chart": {
+    "type": "bar",
+    "categories": [
+     "Open",
+     "Partly shaded",
+     "Shaded"
+    ],
+    "unit": "Air temperature at 3 pm, °C",
+    "min": 0,
+    "max": 42,
+    "highlight": "Shaded",
+    "format": "0.0",
+    "series": [
+     {
+      "name": "Temperature",
+      "values": [
+       35.5,
+       33.2,
+       30.5
+      ]
+     }
+    ]
+   },
+   "takeaway": {
+    "value": "−5 °C",
+    "text": "at 3 pm, shaded against open streets"
+   },
+   "source": "Simulated data. n = 24 streets for each group.",
+   "alt": "Temperature by shade level. Shaded streets reach 30.5 degrees at 3 pm, open streets 35.5.",
+   "notes": "Point at the gap at three o'clock. In the morning the groups hardly differ."
+  },
+  {
+   "kind": "figure",
+   "section": "Results",
+   "title": "Five crossings in the south combine heat and crowds",
+   "image": "demo-map.jpg",
+   "alt": "Map of an invented riverside city with five marked crossings",
+   "side": [
+    {
+     "head": "5",
+     "text": "crossings above 34 °C"
+    },
+    {
+     "head": "18%",
+     "text": "of all walking trips"
+    },
+    {
+     "head": "2",
+     "text": "have any trees"
+    }
+   ],
+   "source": "Invented city. Simulated data.",
+   "notes": "The river cools the north bank. The five dots are where we would plant first."
+  },
+  {
+   "kind": "picture",
+   "section": "Results",
+   "title": "The river cools the north bank first",
+   "image": "demo-cover.jpg",
+   "alt": "Map of the invented city without place names",
+   "caption": "Invented city. Simulated data.",
+   "notes": "Let the map stand for a few seconds before you speak."
+  },
+  {
+   "kind": "compare",
+   "section": "Results",
+   "title": "Trees cost more at first but do more over time",
+   "left": {
+    "icon": "umbrella",
+    "head": "Shade sails",
+    "items": [
+     "Ready in weeks",
+     "Cool only the spot below",
+     "Replace every 8 years"
+    ]
+   },
+   "right": {
+    "icon": "trees",
+    "head": "Street trees",
+    "items": [
+     "Five years to useful shade",
+     "Cool the whole block",
+     "Grow in value"
+    ]
+   },
+   "winner": "right",
+   "verdict": "Use sails now at the five crossings, and plant at the same time.",
+   "notes": "This is a choice of timing, not of one or the other."
+  },
+  {
+   "kind": "stats",
+   "section": "Results",
+   "title": "Shade brings part of the crowd back",
+   "stats": [
+    {
+     "value": "+22%",
+     "label": "people at 3 pm on shaded streets"
+    },
+    {
+     "value": "72",
+     "label": "streets, 24 for each shade level"
+    },
+    {
+     "value": "6 of 7",
+     "label": "weeks with the same pattern"
+    }
+   ],
+   "note": "95% interval for the first number: 14% to 30%. Simulated data.",
+   "notes": "Say the interval aloud."
+  },
+  {
+   "kind": "table",
+   "section": "Results",
+   "title": "The effect holds after we adjust for street type",
+   "header": [
+    "Model",
+    "Shade effect, °C",
+    "95% interval",
+    "Streets"
+   ],
+   "rows": [
+    [
+     "Unadjusted",
+     "−5.0",
+     "−5.8 to −4.2",
+     "72"
+    ],
+    [
+     "+ width and traffic",
+     "−4.6",
+     "−5.5 to −3.7",
+     "72"
+    ],
+    [
+     "+ land use",
+     "−4.4",
+     "−5.3 to −3.5",
+     "70"
+    ]
+   ],
+   "highlight": 2,
+   "source": "Simulated data.",
+   "notes": "Two streets drop out because their land use changed during the study."
+  },
+  {
+   "kind": "equation",
+   "section": "Method",
+   "title": "One model compares streets at the same hour",
+   "equation": "Tₛₕ = α + β·Shadeₛ + γₕ + εₛₕ",
+   "terms": [
+    {
+     "symbol": "Tₛₕ",
+     "meaning": "temperature on street s at hour h"
+    },
+    {
+     "symbol": "β",
+     "meaning": "effect of shade, the number we want"
+    },
+    {
+     "symbol": "γₕ",
+     "meaning": "one level for each hour"
+    },
+    {
+     "symbol": "εₛₕ",
+     "meaning": "error, grouped by street"
+    }
+   ],
+   "notes": "Skip this for a general audience."
+  },
+  {
+   "kind": "timeline",
+   "section": "Outlook",
+   "title": "Planting can start before next summer",
+   "events": [
+    {
+     "when": "Jan",
+     "head": "Agree sites",
+     "text": "with residents"
+    },
+    {
+     "when": "Mar",
+     "head": "Install sails",
+     "text": "at five crossings",
+     "now": true
+    },
+    {
+     "when": "Oct",
+     "head": "Plant trees",
+     "text": "120 street trees"
+    },
+    {
+     "when": "2028",
+     "head": "Measure again",
+     "text": "same 72 streets"
+    }
+   ],
+   "notes": "March is the step we need support for."
+  },
+  {
+   "kind": "quote",
+   "section": "Outlook",
+   "title": "Quote",
+   "text": "I walk my dog on the other side now, even if it takes longer.",
+   "source": "Resident, interview 14 (invented)",
+   "notes": "Let people read it."
+  },
+  {
+   "kind": "takeaways",
+   "section": "Outlook",
+   "title": "What to remember",
+   "items": [
+    {
+     "head": "Shade matters most at 3 pm",
+     "text": "The gap reaches 5 °C"
+    },
+    {
+     "head": "People follow the shade",
+     "text": "22% more on shaded streets"
+    },
+    {
+     "head": "Start with five crossings",
+     "text": "Sails now, trees in autumn"
+    }
+   ],
+   "notes": "Repeat the first point. Then stop."
+  },
+  {
+   "kind": "closing",
+   "section": "Outlook",
+   "title": "Thank you. Which street would you shade first?",
+   "items": [
+    {
+     "icon": "file-text",
+     "head": "Paper and data",
+     "text": "example.org/shade"
+    },
+    {
+     "icon": "message",
+     "head": "Talk to me",
+     "text": "at the poster session"
+    }
+   ],
+   "contact": "Ada Rivera",
+   "links": [
+    "ada@example.org"
+   ],
+   "refs": [
+    "Rivera A, Okoye S. Shade and street life. Invented Journal, 2027.",
+    "Okoye S. Counting people outdoors. Invented Press, 2025."
+   ],
+   "notes": "Leave this slide up during questions."
+  }
+ ]
+}

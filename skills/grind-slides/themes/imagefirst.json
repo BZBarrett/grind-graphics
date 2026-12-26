@@ -1,0 +1,33 @@
+{
+ "name": "Image first",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "14171A",
+  "muted": "555D66",
+  "panel": "F2F4F5",
+  "line": "CBD1D6",
+  "accent": "C8401C",
+  "accent2": "2B6777",
+  "series": [
+   "C8401C",
+   "2B6777",
+   "8B949D",
+   "E0A93B"
+  ]
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 36,
+  "cover": "picture",
+  "statement": "side",
+  "panel": "none",
+  "steps": "line",
+  "takeaways": "columns",
+  "furniture": "num",
+  "icon_style": "circle",
+  "cover_size": 44
+ }
+}

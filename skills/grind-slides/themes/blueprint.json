@@ -1,0 +1,37 @@
+{
+ "name": "Blueprint",
+ "colors": {
+  "bg": "153E75",
+  "ink": "FFFFFF",
+  "muted": "BCD2EC",
+  "panel": "1B4A89",
+  "line": "2B5C9C",
+  "accent": "FFD84D",
+  "accent2": "A9C6E8",
+  "series": [
+   "FFD84D",
+   "A9C6E8",
+   "FFFFFF",
+   "7FD1C7"
+  ],
+  "quiet": "6F97C9"
+ },
+ "fonts": {
+  "head": "Courier New",
+  "body": "Arial"
+ },
+ "layout": {
+  "title_size": 28,
+  "title_caps": true,
+  "cover": "frame",
+  "statement": "plain",
+  "statement_size": 40,
+  "panel": "outline",
+  "steps": "flow",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "plain",
+  "backdrop": "grid",
+  "cover_size": 36
+ }
+}

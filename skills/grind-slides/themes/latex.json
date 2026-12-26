@@ -1,0 +1,37 @@
+{
+ "name": "LaTeX talk",
+ "colors": {
+  "bg": "FAFAFA",
+  "ink": "23373B",
+  "muted": "56666A",
+  "panel": "ECEFEF",
+  "line": "B9C3C5",
+  "accent": "C5571B",
+  "accent2": "1B7F79",
+  "series": [
+   "C5571B",
+   "1B7F79",
+   "5C6F9E",
+   "7E878A"
+  ],
+  "band": "23373B",
+  "title": "FFFFFF"
+ },
+ "fonts": {
+  "head": "Cambria",
+  "body": "Cambria"
+ },
+ "layout": {
+  "title_mode": "band",
+  "title_size": 30,
+  "title_bold": false,
+  "cover": "center",
+  "statement": "center",
+  "panel": "fill",
+  "steps": "numbers",
+  "takeaways": "rows",
+  "furniture": "footer",
+  "icon_style": "ring",
+  "cover_size": 46
+ }
+}

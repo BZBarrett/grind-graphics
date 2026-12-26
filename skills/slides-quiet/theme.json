@@ -1,0 +1,35 @@
+{
+ "name": "Quiet white",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "22262B",
+  "muted": "646C76",
+  "panel": "F7F8F9",
+  "line": "D5DADF",
+  "accent": "3E6C94",
+  "accent2": "B9774A",
+  "series": [
+   "3E6C94",
+   "B9774A",
+   "7C8A5B",
+   "8C93A0"
+  ]
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 34,
+  "title_bold": false,
+  "margin": 1.1,
+  "cover": "left",
+  "statement": "plain",
+  "panel": "none",
+  "steps": "line",
+  "takeaways": "rows",
+  "furniture": "folio",
+  "icon_style": "plain",
+  "cover_size": 50
+ }
+}

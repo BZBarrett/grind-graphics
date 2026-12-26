@@ -1,0 +1,34 @@
+{
+ "name": "Chalkboard",
+ "colors": {
+  "bg": "22382F",
+  "ink": "F3F1E6",
+  "muted": "C0CDBF",
+  "panel": "2C463B",
+  "line": "8FA596",
+  "accent": "F6D76B",
+  "accent2": "9CCBE0",
+  "series": [
+   "F6D76B",
+   "9CCBE0",
+   "F0A58F",
+   "BFE0A8"
+  ]
+ },
+ "fonts": {
+  "head": "Comic Sans MS",
+  "body": "Comic Sans MS"
+ },
+ "layout": {
+  "title_size": 32,
+  "cover": "center",
+  "statement": "center",
+  "panel": "dash",
+  "steps": "flow",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "plain",
+  "icon_multi": true,
+  "cover_size": 46
+ }
+}

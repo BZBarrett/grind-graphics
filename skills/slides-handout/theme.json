@@ -1,0 +1,38 @@
+{
+ "name": "Print handout",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "111111",
+  "muted": "4D4D4D",
+  "panel": "F2F2F2",
+  "line": "B5B5B5",
+  "accent": "111111",
+  "accent2": "6B6B6B",
+  "series": [
+   "111111",
+   "7A7A7A",
+   "B0B0B0",
+   "4D4D4D"
+  ],
+  "quiet": "BDBDBD"
+ },
+ "fonts": {
+  "head": "Times New Roman",
+  "body": "Arial"
+ },
+ "layout": {
+  "title_size": 28,
+  "title_w": 8.8,
+  "cover": "left",
+  "statement": "plain",
+  "statement_size": 36,
+  "panel": "outline",
+  "steps": "rows",
+  "takeaways": "rows",
+  "furniture": "num",
+  "icon_style": "plain",
+  "backdrop": "notes",
+  "body_w": 8.75,
+  "cover_size": 40
+ }
+}

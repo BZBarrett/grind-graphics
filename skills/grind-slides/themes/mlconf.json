@@ -1,0 +1,34 @@
+{
+ "name": "ML conference",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "2A2640",
+  "muted": "655F7D",
+  "panel": "F3F1FC",
+  "line": "D2CCEC",
+  "accent": "6750C9",
+  "accent2": "1C9C8A",
+  "series": [
+   "6750C9",
+   "1C9C8A",
+   "EF8354",
+   "3E8EDE"
+  ]
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 36,
+  "cover": "cards",
+  "statement": "center",
+  "panel": "tint",
+  "steps": "flow",
+  "takeaways": "columns",
+  "furniture": "dots",
+  "icon_style": "tile",
+  "icon_multi": true,
+  "cover_size": 46
+ }
+}

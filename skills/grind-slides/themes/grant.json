@@ -1,0 +1,36 @@
+{
+ "name": "Grant briefing",
+ "colors": {
+  "bg": "FFFFFF",
+  "ink": "14453D",
+  "muted": "547069",
+  "panel": "ECF5F0",
+  "line": "BBD3C8",
+  "accent": "217A52",
+  "accent2": "E3A02C",
+  "series": [
+   "217A52",
+   "E3A02C",
+   "14453D",
+   "4C86A8"
+  ],
+  "quiet": "B7C6BF"
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 34,
+  "cover": "block",
+  "statement": "side",
+  "panel": "round",
+  "steps": "numbers",
+  "takeaways": "columns",
+  "furniture": "tracker",
+  "title_y": 0.65,
+  "icon_style": "circle",
+  "cover_size": 46,
+  "callout": "accent"
+ }
+}

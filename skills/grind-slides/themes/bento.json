@@ -1,0 +1,37 @@
+{
+ "name": "Bento cards",
+ "colors": {
+  "bg": "EEF0F4",
+  "ink": "1D2033",
+  "muted": "5D6278",
+  "panel": "FFFFFF",
+  "line": "CDD2DF",
+  "accent": "3D43B8",
+  "accent2": "F0725C",
+  "series": [
+   "3D43B8",
+   "F0725C",
+   "2AA198",
+   "9AA0B5"
+  ],
+  "card": "FFFFFF",
+  "quiet": "B9BECF"
+ },
+ "fonts": {
+  "head": "Calibri",
+  "body": "Calibri"
+ },
+ "layout": {
+  "title_size": 36,
+  "cover": "cards",
+  "statement": "invert",
+  "panel": "shadow",
+  "steps": "cards",
+  "takeaways": "columns",
+  "furniture": "dots",
+  "icon_style": "tile",
+  "icon_multi": false,
+  "cover_size": 50,
+  "callout": "accent"
+ }
+}
